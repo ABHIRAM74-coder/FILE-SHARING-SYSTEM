@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WormholeX - Full Duplex Sharing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container glass">
+    <h1>⚡ WormholeX</h1>
+    <h3>Full Duplex Secure File Sharing</h3>
+
+    <input id="codeInput" placeholder="Enter or Generate Code">
+
+    <div class="btn-row">
+        <button onclick="generateCode()">Generate Code</button>
+        <button onclick="joinRoom()">Join Room</button>
+    </div>
+
+    <p id="status"></p>
+
+    <hr>
+
+    <h2>Send File →</h2>
+    <input type="file" id="sendFile">
+    <button onclick="sendFile()">Send</button>
+
+    <h2>Reply Back ←</h2>
+    <input type="file" id="replyFile">
+    <button onclick="sendReply()">Reply</button>
+
+    <div class="progress-bar">
+        <div id="progress"></div>
+    </div>
+</div>
+
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script src="duplex.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WormholeX - Full Duplex Sharing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container glass">
+    <h1>⚡ WormholeX</h1>
+    <h3>Full Duplex Secure File Sharing</h3>
+
+    <input id="codeInput" placeholder="Enter or Generate Code">
+
+    <div class="btn-row">
+        <button onclick="generateCode()">Generate Code</button>
+        <button onclick="joinRoom()">Join Room</button>
+    </div>
+
+    <p id="status"></p>
+
+    <hr>
+
+    <h2>Send File →</h2>
+    <input type="file" id="sendFile">
+    <button onclick="sendFile()">Send</button>
+
+    <h2>Reply Back ←</h2>
+    <input type="file" id="replyFile">
+    <button onclick="sendReply()">Reply</button>
+
+    <div class="progress-bar">
+        <div id="progress"></div>
+    </div>
+
+    <!-- 🔽🔽 ADD CHAT UI EXACTLY HERE 🔽🔽 -->
+
+    <hr>
+
+    <h2>💬 Secure Chat</h2>
+
+    <div id="chatBox" style="
+        height: 150px;
+        overflow-y: auto;
+        background: rgba(0,0,0,0.3);
+        padding: 10px;
+        border-radius: 10px;
+        margin-bottom: 10px;
+    "></div>
+
+    <input id="chatInput" placeholder="Type your message">
+    <button onclick="sendMessage()">Send</button>
+
+    <!-- 🔼🔼 CHAT UI ENDS HERE 🔼🔼 -->
+
+</div>
+
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script src="duplex.js"></script>
+
+</body>
+</html>
